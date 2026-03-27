@@ -1,0 +1,21 @@
+# Assets and Folders
+narrators/
+music/
+Jangan_Ditahan_Ini_Bahayanya_Kalau_Kamu_Tidak_Bisa_Kentut/
+New folder/
+
+# Logs and Temp
+logs/
+*.log
+temp_master_audio.wav
+concat_list.txt
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
